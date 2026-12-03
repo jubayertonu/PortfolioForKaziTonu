@@ -20,10 +20,19 @@ export interface LinkedInPost {
 }
 
 /** ISO date of the last sync, e.g. "2026-10-05" */
-export const postsUpdatedAt = "2026-11-29";
+export const postsUpdatedAt = "2026-12-04";
 
 export const linkedinPosts: LinkedInPost[] = [
   {
+    id: "7533699824601157632",
+    text: `Kazi Tonu CV – Workplace Safety & Health Coordinator`,
+    image: "/posts/7533699824601157632.jpg",
+    date: "2026-12-02",
+    reactions: null,
+    comments: null,
+    url: "https://www.linkedin.com/feed/update/urn:li:activity:7533699824601157632",
+  },
+{
     id: "7520508408236646401",
     text: `⚠️ Never stand under a suspended load. Ever.
 Watch this video from a bridge construction site. A crane is lifting a huge concrete girder — but it is hanging from one end only, so the whole beam is tilting in the air. Workers are standing right beside it. One man is even guiding it with his own hands.
@@ -43,8 +52,8 @@ Have you ever had to stop a lift because it did not look safe? Share it in the c
     reactions: 5,
     comments: null,
     url: "https://www.linkedin.com/feed/update/urn:li:activity:7520508408236646401/",
-  },
-  {
+  }
+{
     id: "7519147355879772162",
     text: `🏗️ "A 12 mm WIRE ROPE SLING CAN LIFT OVER 1 TONNE — UNTIL A BAD SLING ANGLE DOUBLES THE LOAD ON EACH LEG."
 A sling does not break because it is weak. It breaks because someone rigged it at the wrong angle. A two-leg sling pulled flat at 30° puts 100% of the load on EACH leg — and a dropped load does not give second chances. On site, the rigger's angle decision is the lift's safety factor. 😟
@@ -62,9 +71,8 @@ Here is my quick sling-safety check. Save this. 📋
     reactions: 5,
     comments: null,
     url: "https://www.linkedin.com/feed/update/urn:li:activity:7519147355879772162/",
-  },
-
-  {
+  }
+{
     id: "7518786523492782080",
     text: `🔥 "A FIRE CAN DOUBLE IN SIZE EVERY 60 SECONDS." ⏱️
 One minute. That is all it takes for a small site fire to become a big one. And the red extinguisher on the wall? If nobody inspected it this month, it might be nothing more than red decoration. On construction sites — hot works, welding sparks, temporary wiring — fire is always one careless moment away. 🥺
@@ -84,8 +92,8 @@ Here is my monthly 60-second extinguisher check. Save this. 📋
     reactions: 2,
     comments: null,
     url: "https://www.linkedin.com/feed/update/urn:li:activity:7518786523492782080/",
-  },
-  {
+  }
+{
     id: "7518426688452657152",
     text: `🔨 "A 1 KG SPANNER DROPPED FROM A 10-STOREY HDB BLOCK HITS THE GROUND AT NEARLY 90 KM/H." 💥
 Simple physics: 1 kg × 30 metres of fall = about 90 km/h impact speed and nearly 300 joules of energy. A hard hat is tested with just 3.6 kg dropped from 1.5 metres — it protects against small knocks, not a tool falling ten storeys. Struck-by falling objects is one of construction's classic killers, and it needs no machinery — just a slippery glove and gravity. 🥺
@@ -103,8 +111,8 @@ On HDB maintenance works we are up on blocks every day — spanners, bolts, smal
     reactions: null,
     comments: null,
     url: "https://www.linkedin.com/feed/update/urn:li:activity:7518426688452657152/",
-  },
-  {
+  }
+{
     id: "7518055753891614720",
     text: `⚡ "THE SPARK YOU CAN BARELY FEEL CAN BURN DOWN A SITE." 🔥
 Petrol vapour can ignite from a spark carrying as little as 0.2 millijoules of energy — and a worker walking across the site can build up thousands of volts of static without feeling a thing. One unseen spark during refuelling, and you have a fire nobody planned for.
@@ -122,8 +130,8 @@ On our sites we store diesel, we run generators, we dispense fuel into container
     reactions: null,
     comments: null,
     url: "https://www.linkedin.com/feed/update/urn:li:activity:7518055753891614720/",
-  },
-  {
+  }
+{
     id: "7517698905627828225",
     text: `🦺 Almost 3 years as a Safety Coordinator in Singapore construction. 🚧
 In all that time, no one on my watch has lost their life — and I do not take that for granted for a single day. 🙏
@@ -141,8 +149,8 @@ The site taught me these 5 lessons the hard way. Here they are:
     reactions: 9,
     comments: 1,
     url: "https://www.linkedin.com/feed/update/urn:li:activity:7517698905627828225/",
-  },
-  {
+  }
+{
     id: "7517334844247552000",
     text: `⚠️ EVERY TIME A WORKER GETS HURT, THE FIRST QUESTION IS THE SAME: "WAS HE WEARING HIS PPE?" 😠
 But almost nobody asks the second question — the one that could have prevented it: "Why was the hazard still there at all?"
@@ -158,8 +166,8 @@ But almost nobody asks the second question — the one that could have prevented
     reactions: 1,
     comments: null,
     url: "https://www.linkedin.com/feed/update/urn:li:activity:7517334844247552000/",
-  },
-  {
+  }
+{
     id: "7517038232165879808",
     text: `🌫️ Singapore is choking right now — the 24-hour PSI crossed 200 in parts of the island this week, and many of us are coughing, with itchy eyes and tight chests. If you work outdoors, this one is for you. 🤧
 The haze is back, and PM2.5 particles are so tiny they go deep into your lungs and even into your blood. Here is what you SHOULD do and what you should NOT do:
@@ -182,25 +190,5 @@ How are you coping with the haze at your workplace? 🏗️
     reactions: 1,
     comments: null,
     url: "https://www.linkedin.com/feed/update/urn:li:activity:7517038232165879808/",
-  },
-  {
-    id: "7516971335592382464",
-    text: `🔥 THE WRONG EXTINGUISHER CAN KILL YOU FASTER THAN THE FIRE.
-A worker sees flames on an electrical panel. He grabs the nearest red extinguisher and sprays water straight at it. The water conducts the current right back through the stream — the rescue becomes the second casualty. 💔
-Not every red canister fights every fire. Using the wrong one turns a small fire into a disaster. 🧯
-👷 Here is what we drill into every crew on site:
-1️⃣ 🔥 Know the 5 fire classes — A (wood, paper), B (flammable liquids), C (flammable gases), E (electrical), F (cooking oils). One wrong match and the "rescue" makes it worse.
-2️⃣ 💧 NEVER spray water on an electrical fire or burning oil — water conducts electricity, and on burning oil it makes the fire erupt and spread. That is how people die trying to help.
-3️⃣ ❄️ CO₂ is the king for electrical fires — no residue, safe on live equipment. But hold the horn by the handle only — the discharge can freeze-burn your hand, and in a small room it pushes oxygen out. Ventilate after.
-4️⃣ 🟡 ABC dry powder handles most fires — wood, liquids, gas, electrical. But the powder leaves corrosive residue that wrecks machines and electronics, so don't waste it where CO₂ would do.
-5️⃣ 🎯 Remember P.A.S.S. — Pull the pin, Aim LOW at the base of the flames, Squeeze the handle, Sweep side to side. Spray the flames instead of the base and you will empty the whole canister for nothing. A 9kg extinguisher gives you about 20–25 seconds — make them count.
-The rule: match the extinguisher to the fire — or don't fight it at all. If it is bigger than a wastebasket, get out and call 995. 💪
-❓ When did your team last run a hands-on extinguisher drill — not a briefing, a real pull-the-pin drill? Tell us below. 👇
-#WSH #SafetyCoordinator #SingaporeConstruction #FireSafety #FireExtinguisher #EmergencyPreparedness #SafetyFirst #ZeroHarm`,
-    image: "/posts/7516971335592382464.jpg",
-    date: "2026-10-17",
-    reactions: null,
-    comments: null,
-    url: "https://www.linkedin.com/feed/update/urn:li:activity:7516971335592382464/",
-  },
+  }
 ];
