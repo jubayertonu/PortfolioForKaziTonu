@@ -20,19 +20,10 @@ export interface LinkedInPost {
 }
 
 /** ISO date of the last sync, e.g. "2026-10-05" */
-export const postsUpdatedAt = "2026-12-04";
+export const postsUpdatedAt = "2026-12-05";
 
 export const linkedinPosts: LinkedInPost[] = [
   {
-    id: "7533699824601157632",
-    text: `Kazi Tonu CV – Workplace Safety & Health Coordinator`,
-    image: "/posts/7533699824601157632.jpg",
-    date: "2026-12-02",
-    reactions: null,
-    comments: null,
-    url: "https://www.linkedin.com/feed/update/urn:li:activity:7533699824601157632",
-  },
-{
     id: "7520508408236646401",
     text: `⚠️ Never stand under a suspended load. Ever.
 Watch this video from a bridge construction site. A crane is lifting a huge concrete girder — but it is hanging from one end only, so the whole beam is tilting in the air. Workers are standing right beside it. One man is even guiding it with his own hands.
@@ -190,5 +181,36 @@ How are you coping with the haze at your workplace? 🏗️
     reactions: 1,
     comments: null,
     url: "https://www.linkedin.com/feed/update/urn:li:activity:7517038232165879808/",
+  },
+{
+    id: "7516971335592382464",
+    text: `🔥 THE WRONG EXTINGUISHER CAN KILL YOU FASTER THAN THE FIRE.
+
+A worker sees flames on an electrical panel. He grabs the nearest red extinguisher and sprays water straight at it. The water conducts the current right back through the stream — the rescue becomes the second casualty. 💔
+
+Not every red canister fights every fire. Using the wrong one turns a small fire into a disaster. 🧯
+
+👷 Here is what we drill into every crew on site:
+
+1️⃣ 🔥 Know the 5 fire classes — A (wood, paper), B (flammable liquids), C (flammable gases), E (electrical), F (cooking oils). One wrong match and the "rescue" makes it worse.
+
+2️⃣ 💧 NEVER spray water on an electrical fire or burning oil — water conducts electricity, and on burning oil it makes the fire erupt and spread. That is how people die trying to help.
+
+3️⃣ ❄️ CO₂ is the king for electrical fires — no residue, safe on live equipment. But hold the horn by the handle only — the discharge can freeze-burn your hand, and in a small room it pushes oxygen out. Ventilate after.
+
+4️⃣ 🟡 ABC dry powder handles most fires — wood, liquids, gas, electrical. But the powder leaves corrosive residue that wrecks machines and electronics, so don't waste it where CO₂ would do.
+
+5️⃣ 🎯 Remember P.A.S.S. — Pull the pin, Aim LOW at the base of the flames, Squeeze the handle, Sweep side to side. Spray the flames instead of the base and you will empty the whole canister for nothing. A 9kg extinguisher gives you about 20–25 seconds — make them count.
+
+The rule: match the extinguisher to the fire — or don't fight it at all. If it is bigger than a wastebasket, get out and call 995. 💪
+
+❓ When did your team last run a hands-on extinguisher drill — not a briefing, a real pull-the-pin drill? Tell us below. 👇
+
+#WSH #SafetyCoordinator #SingaporeConstruction #FireSafety #FireExtinguisher #EmergencyPreparedness #SafetyFirst #ZeroHarm`,
+    image: "/posts/7516971335592382464.jpg",
+    date: "2026-10-17",
+    reactions: null,
+    comments: null,
+    url: "https://www.linkedin.com/feed/update/urn:li:activity:7516971335592382464",
   }
 ];
