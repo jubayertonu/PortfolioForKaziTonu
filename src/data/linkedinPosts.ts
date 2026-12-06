@@ -20,14 +20,26 @@ export interface LinkedInPost {
 }
 
 /** ISO date of the last sync, e.g. "2026-10-05" */
-export const postsUpdatedAt = "2026-12-05";
+export const postsUpdatedAt = "2026-12-07";
 
 export const linkedinPosts: LinkedInPost[] = [
   {
+    id: "7535372765571457025",
+    text: `🎉 WPLN — all five modules complete!
+I've completed my Workplace Literacy and Numeracy set — Reading, Writing, Listening, Speaking, and Numeracy.
+These skills matter every day on site — reading drawings and permits, writing reports, listening in briefings, speaking up in toolbox talks, and getting the numbers right. Glad to have the full set done.
+#WPLN #WorkplaceLiteracy #Numeracy #LifelongLearning #WSH #Singapore`,
+    image: "/posts/7535372765571457025.jpg",
+    date: "2026-12-07",
+    reactions: 1,
+    comments: null,
+    url: "https://www.linkedin.com/feed/update/urn:li:activity/7535372765571457025",
+  },
+  {
     id: "7520508408236646401",
     text: `⚠️ Never stand under a suspended load. Ever.
-Watch this video from a bridge construction site. A crane is lifting a huge concrete girder — but it is hanging from one end only, so the whole beam is tilting in the air. Workers are standing right beside it. One man is even guiding it with his own hands.
-There is no tag line. No barricaded area. No lifting plan being followed. And then the girder slips and crashes to the ground. Tonnes of concrete, in one second.
+Watch this video from a bridge construction site. A crane is lifting a huge concrete girder — but it is not balanced. The load is tilted. One side is heavier.
+There is no tag line. No barricaded area. No lifting plan being followed. And then the girder slips — and drops onto the bridge deck below.
 Anyone standing underneath would not have had a chance to run.
 The rule is simple:
 ✅ Plan every lift
@@ -36,112 +48,111 @@ The rule is simple:
 ✅ Guide loads with tag lines from a safe distance — never with your hands
 ❌ Never stand under or beside a suspended load
 Your life is worth more than any shortcut. Stay out of the danger zone.
-Have you ever had to stop a lift because it did not look safe? Share it in the comments — your story could save someone's life. 👇
+Have you ever had to stop a lift because it did not look safe? Share it in the comments — your story could save a life. 👇
 #WSH #SafetyCoordinator #SingaporeConstruction #WorkplaceSafety #LiftingSafety #CraneSafety #ConstructionSafety #SafetyFirst #SafetyAwareness #StopTheDrop`,
     image: "/posts/7520508408236646401.jpg",
     date: "2026-10-26",
     reactions: 5,
     comments: null,
-    url: "https://www.linkedin.com/feed/update/urn:li:activity:7520508408236646401/",
+    url: "https://www.linkedin.com/feed/update/urn:li:activity/7520508408236646401",
   },
-{
+  {
     id: "7519147355879772162",
-    text: `🏗️ "A 12 mm WIRE ROPE SLING CAN LIFT OVER 1 TONNE — UNTIL A BAD SLING ANGLE DOUBLES THE LOAD ON EACH LEG."
-A sling does not break because it is weak. It breaks because someone rigged it at the wrong angle. A two-leg sling pulled flat at 30° puts 100% of the load on EACH leg — and a dropped load does not give second chances. On site, the rigger's angle decision is the lift's safety factor. 😟
+    text: `🏗️ "A 12 mm WIRE ROPE SLING CAN LIFT OVER 1 TONNE — UNTIL A BAD SLING ANGLE DOUBLES THE LOAD ON EACH LEG." ⚠️
+A sling does not break because it is weak. It breaks because someone rigged it at the wrong angle. A two-leg sling at a wide angle can put double the load on each leg — and turn a 1-tonne lift into a 2-tonne pull on each leg. That is how a safe lift becomes a dropped load.
 Here is my quick sling-safety check. Save this. 📋
-1️⃣ 📐 Know your SWL — the rule of thumb: SWL (kg) = 8 × D², where D is the rope diameter in mm. A 12 mm rope: 8 × 144 = 1,152 kg ≈ 1.15 tonnes. Never guess the capacity — read the sling tag first. 🏷️
-2️⃣ 📏 Respect the sling angle — the flatter the legs, the harder each leg works. At 60° from horizontal, each leg carries ~58% of the load. At 45°, ~71%. At 30°, each leg carries 100%. Simple rule: never rig below 30°. 📐
-3️⃣ 👀 Inspect before EVERY lift — reject the sling if you see: 10 or more broken wires in one lay length, kinks, birdcaging (strands opening up like a cage), corrosion, or heat damage. One damaged sling is a dropped load waiting to happen. 🚫
-4️⃣ 🛡️ Protect against sharp edges — a sharp corner on the load can slash a wire rope sling's strength. Always use softeners, edge protectors, or packing between the sling and the load. 📦
-5️⃣ 🔖 Trust only a tagged sling — every certified sling carries a legible ID tag with its rated capacity. No readable tag = no lift. Get it re-certified by a competent person first. ✅
-💪 THE RULE: If you cannot read the tag or you cannot keep the angle above 30°, DO NOT LIFT. Re-sling it right — a five-minute re-rig beats a lifetime of regret. 🚫
-❓ When did YOU last check the sling angle on a two-leg lift — did anyone actually measure it, or did it just "look okay"? Tell me below. 👇
+1️⃣ 📐 Know your SWL — the rule of thumb: SWL (kg) = 8 × D², where D is the rope diameter in mm. A 12 mm rope sling, properly rigged, lifts around 1,150 kg. (Always check the tag — the tag rules, not the formula.)
+2️⃣ 📏 Respect the sling angle — the flatter the legs, the harder each leg works. At 60° from horizontal, each leg already carries the full load. At 30°, each leg carries DOUBLE. Keep the angle above 60° where you can.
+3️⃣ 👀 Inspect before EVERY lift — reject the sling if you see: 10 or more broken wires in one lay length, one broken wire at the end fitting, kinks, crushed strands or heat damage, or a missing or unreadable tag.
+4️⃣ 🛡️ Protect against sharp edges — a sharp corner on the load can slash a wire rope sling's strength by up to 50%. Use a softener or edge protector, every time.
+5️⃣ 🔖 Trust only a tagged sling — every certified sling carries a legible ID tag with its rated capacity, date and inspection history. No tag = do not lift.
+💪 THE RULE: If you cannot read the tag or you cannot keep the angle above 30°, DO NOT LIFT. Re-sling it, or stop the job. Your life is worth more than a shortcut.
+❓ When did YOU last check the sling angle on a two-leg lift — did anyone actually measure it, or did you just trust it looked fine? 👇
 #WSH #SafetyCoordinator #SingaporeConstruction #LiftingSafety #RiggingSafety #CraneSafety #SafetyFirst #ToolboxTalk`,
     image: "/posts/7519147355879772162.jpg",
     date: "2026-10-23",
     reactions: 5,
     comments: null,
-    url: "https://www.linkedin.com/feed/update/urn:li:activity:7519147355879772162/",
+    url: "https://www.linkedin.com/feed/update/urn:li:activity/7519147355879772162",
   },
-{
+  {
     id: "7518786523492782080",
     text: `🔥 "A FIRE CAN DOUBLE IN SIZE EVERY 60 SECONDS." ⏱️
-One minute. That is all it takes for a small site fire to become a big one. And the red extinguisher on the wall? If nobody inspected it this month, it might be nothing more than red decoration. On construction sites — hot works, welding sparks, temporary wiring — fire is always one careless moment away. 🥺
+One minute. That is all it takes for a small site fire to become a big one. And the red extinguisher on the wall is your only line of defence — if it works.
 Here is my monthly 60-second extinguisher check. Save this. 📋
-1️⃣ 🟢 Gauge in the GREEN — the needle must sit in the green zone. Red or low pressure = send it for service, do not put it back on the hook.
-2️⃣ 📌 Pin, seal and tamper tag intact — if the pin is missing or the seal is broken, someone may have used it and hung it back empty.
+1️⃣ 🟢 Gauge in the GREEN — the needle must sit in the green zone. Red or low pressure = send it for service today.
+2️⃣ 📌 Pin, seal and tamper tag intact — if the pin is missing or the seal is broken, someone may have used it (or played with it). Report it.
 3️⃣ 🧯 Hose and nozzle clear — no cracks, no blockage, no melted plastic. A blocked nozzle turns the extinguisher into a paperweight.
-4️⃣ 🛡️ Body in good shape — no rust, dents or corrosion, and the label readable. Know your class: A for wood and paper, B for flammable liquids, C for gases — and never water on an electrical fire. ⚡
-5️⃣ 📍 Right place, easy reach — mounted on its bracket, sign visible, path clear. An extinguisher buried behind stacked materials might as well not exist.
-6️⃣ 🗓️ Service date current — monthly visual check by us on site, full service by a competent person every year. An expired service tag means a failed inspection.
-💪 THE RULE: If you cannot confirm it works, assume it does not. Inspect monthly, service yearly — a dead extinguisher is just red decoration on the wall.
-🚫
+4️⃣ 🛡️ Body in good shape — no rust, dents or corrosion, and the label readable. Know your class: A for wood and paper, B for flammable liquid, C for gas, E for electrical.
+5️⃣ 📍 Right place, easy reach — mounted on its bracket, sign visible, path clear. An extinguisher buried behind materials is useless.
+6️⃣ 🗓️ Service date current — monthly visual check by us on site, full service by a competent person once a year. Check the tag every time.
+💪 THE RULE: If you cannot confirm it works, assume it does not. Inspect monthly, service yearly — and never use water on an electrical fire. 🔥
 ❓ When did YOU last check the fire extinguisher nearest your work area? Be honest — tell me below. 👇
 #WSH #SafetyCoordinator #SingaporeConstruction #FireSafety #SafetyFirst #ZeroHarm #ToolboxTalk`,
     image: "/posts/7518786523492782080.jpg",
     date: "2026-10-22",
     reactions: 2,
     comments: null,
-    url: "https://www.linkedin.com/feed/update/urn:li:activity:7518786523492782080/",
+    url: "https://www.linkedin.com/feed/update/urn:li:activity/7518786523492782080",
   },
-{
+  {
     id: "7518426688452657152",
     text: `🔨 "A 1 KG SPANNER DROPPED FROM A 10-STOREY HDB BLOCK HITS THE GROUND AT NEARLY 90 KM/H." 💥
-Simple physics: 1 kg × 30 metres of fall = about 90 km/h impact speed and nearly 300 joules of energy. A hard hat is tested with just 3.6 kg dropped from 1.5 metres — it protects against small knocks, not a tool falling ten storeys. Struck-by falling objects is one of construction's classic killers, and it needs no machinery — just a slippery glove and gravity. 🥺
-On HDB maintenance works we are up on blocks every day — spanners, bolts, small tools, all with a long way down. Here is how we keep the ground safe:
-1️⃣ 🔗 Tether every tool at height — tool lanyards rated for the tool's weight, clipped to your harness or a rated anchor. If it leaves your hand, it stays with you.
+Simple physics: 1 kg × 30 metres of fall = about 90 km/h impact speed and nearly 300 joules of energy. That is enough to kill a worker or a passer-by below.
+On HDB maintenance works we are up on blocks every day — spanners, bolts, small tools, all with a long way to fall. Here is how we stop a dropped tool becoming a tragedy:
+1️⃣ 🔗 Tether every tool at height — tool lanyards rated for the tool's weight, clipped to your harness or structure. If it can fall, it must be tethered.
 2️⃣ 🧱 Fit toe boards on scaffold platforms — at least 3½ inches (89 mm) high. Small parts roll; toe boards stop them at the edge.
 3️⃣ 🥅 Use debris nets and catch platforms — nets under open edges and scaffold bays catch what toe boards miss.
-4️⃣ 🚧 Barricade the drop zone below — nobody walks under overhead work. Fence it, sign it, enforce it. The exclusion zone is part of the job, not extra.
-5️⃣ 📋 Secure materials before hoisting — loose bolts in an open tray become falling objects the moment the load swings.
-💪 THE RULE: If it can fall, it must be tethered, netted — or the ground below must be clear. No exceptions. ⚠️
+4️⃣ 🚧 Barricade the drop zone below — nobody walks under overhead work. Fence it, sign it, enforce it.
+5️⃣ 📋 Secure materials before hoisting — loose bolts in an open tray become falling objects the moment the load tilts. Box it, strap it, net it.
+💪 THE RULE: If it can fall, it must be tethered, netted — or the ground below must be clear. No exceptions.
 ❓ What is the strangest thing you have ever seen dropped from height on a site? Tell me below. 👇
 #WSH #SafetyCoordinator #SingaporeConstruction #DroppedObjects #WorkAtHeight #SafetyFirst #ZeroHarm`,
     image: "/posts/7518426688452657152.jpg",
     date: "2026-10-21",
     reactions: null,
     comments: null,
-    url: "https://www.linkedin.com/feed/update/urn:li:activity:7518426688452657152/",
+    url: "https://www.linkedin.com/feed/update/urn:li:activity/7518426688452657152",
   },
-{
+  {
     id: "7518055753891614720",
     text: `⚡ "THE SPARK YOU CAN BARELY FEEL CAN BURN DOWN A SITE." 🔥
-Petrol vapour can ignite from a spark carrying as little as 0.2 millijoules of energy — and a worker walking across the site can build up thousands of volts of static without feeling a thing. One unseen spark during refuelling, and you have a fire nobody planned for.
-On our sites we store diesel, we run generators, we dispense fuel into containers every single day. Here is how we do it safely:
-1️⃣ 🔗 Bond before you transfer — connect a metal cable between the two containers so the charge is the same on both. No difference in charge, no spark between them.
-2️⃣ 🌍 Earth to drain the charge — clamp an earthing cable from the container to a proper earth point. Static needs somewhere to go — give it the ground, not the fuel vapour.
-3️⃣ ⛽ Keep the nozzle touching — when filling, keep the nozzle in contact with the container rim the whole time. That contact kills the spark gap before it forms.
-4️⃣ 🚗 Never re-enter your vehicle during refuelling — getting in and out builds static on your clothes. Many petrol-station fires start exactly this way. Stand by the nozzle.
-5️⃣ 🛢️ Never pour petrol into random plastic containers — plastic cannot be bonded, so the charge has nowhere to go. Use proper approved fuel containers only.
+Petrol vapour can ignite from a spark carrying as little as 0.2 millijoules of energy — and a worker walking across a floor can build up thousands of times more than that in static charge.
+On our sites we store diesel, we run generators, we dispense fuel into containers every single day. That is why we bond and earth — every time, without exception. Here is how:
+1️⃣ 🔗 Bond before you transfer — connect a metal cable between the two containers so the charge is the same on both. No difference in charge = no spark.
+2️⃣ 🌍 Earth to drain the charge — clamp an earthing cable from the container to a proper earth point. The static has to go somewhere safe.
+3️⃣ ⛽ Keep the nozzle touching — when filling, keep the nozzle in contact with the container rim the whole time. A gap is where the spark jumps.
+4️⃣ 🚗 Never re-enter your vehicle during refuelling — getting in and out builds static on your clothes and seat. Stay outside until the pump stops.
+5️⃣ 🛢️ Never pour petrol into random plastic containers — plastic cannot be bonded, so the charge has nowhere to go. Use approved, earthed metal containers only.
 💪 THE RULE: Bond it, earth it, THEN pour. Static is invisible — the fire it starts is not. ⚠️🔥
-❓ Have you ever seen earthing clamps used properly on YOUR site? Or is bonding something people skip when they are in a hurry? Tell me below. 👇
+❓ Have you ever seen earthing clamps used properly on YOUR site? Or is bonding something people skip when no one is watching? Tell me below. 👇
 #WSH #SafetyCoordinator #SingaporeConstruction #StaticElectricity #FireSafety #ConstructionSafety #ZeroHarm`,
     image: "/posts/7518055753891614720.jpg",
     date: "2026-10-20",
     reactions: null,
     comments: null,
-    url: "https://www.linkedin.com/feed/update/urn:li:activity:7518055753891614720/",
+    url: "https://www.linkedin.com/feed/update/urn:li:activity/7518055753891614720",
   },
-{
+  {
     id: "7517698905627828225",
     text: `🦺 Almost 3 years as a Safety Coordinator in Singapore construction. 🚧
-In all that time, no one on my watch has lost their life — and I do not take that for granted for a single day. 🙏
+In all that time, no one on my watch has lost their life — and I do not take that for granted for a single day. Behind every statistic is someone's father, brother or son.
 The site taught me these 5 lessons the hard way. Here they are:
-📝 1️⃣ Near misses are FREE lessons — the safety triangle says behind every serious injury, there are hundreds of near misses nobody reported. One reported near miss today can stop one injury tomorrow. Report everything. 📢
-🗣️ 2️⃣ Five minutes can save a life — every morning, Mon–Sat, I hold a toolbox meeting with 10–15 workers before work starts. 5 minutes, one topic, everyone speaks. That small habit has stopped more unsafe acts than any rule book. 📋
-🛑 3️⃣ "Stop work" is the bravest sentence on site — it costs 2 minutes and zero dollars. An accident costs a family everything. Any worker, any time — if it looks unsafe, stop it and ask. 💬
-😴 4️⃣ Fatigue is a silent killer — safety research shows staying awake 17–19 hours can slow your reactions as much as a few drinks behind the wheel. An exhausted worker on a scaffold is as dangerous as a careless one. Rest is a control measure. 🛏️
-❤️ 5️⃣ Everyone goes home to somebody — behind every helmet is a father, a son, a brother. I keep that picture in my head every single shift. That is the real reason for every checklist. 👨👩👧
+📝 1️⃣ Near misses are FREE lessons — the safety triangle says behind every serious injury, there are 29 minor injuries and 300 near misses. Every near miss we report is a free warning. Ignore it, and the next one will cost.
+🗣️ 2️⃣ Five minutes can save a life — every morning, Mon–Sat, I hold a toolbox meeting with 10–15 workers, talking about the day's hazards and the one control that matters most. Five minutes before work beats five minutes of silence after an accident.
+🛑 3️⃣ "Stop work" is the bravest sentence on site — it costs 2 minutes and zero dollars. An accident costs a life, a family, and a project. Any worker can stop work on my site, no questions asked, no punishment.
+😴 4️⃣ Fatigue is a silent killer — safety research shows staying awake 17–19 hours can slow your reactions as much as being over the drink-driving limit. A tired worker on a scaffold is a risk to everyone. Rest is a control, not a luxury.
+❤️ 5️⃣ Everyone goes home to somebody — behind every helmet is a father, a son, a brother. I keep that picture in my mind every time I walk the site. If a control fails, a family loses someone. That is why I never sign off on a shortcut.
 💪 THE RULE: No deadline is worth a funeral. Everybody goes home. Every day. 🏠✅
-❓ What is the single most valuable safety lesson YOUR career has taught you? Tell me in the comments — I genuinely want to learn from you. 👇
+❓ What is the single most valuable safety lesson YOUR career has taught you? Tell me in the comments below. 👇
 #WSH #SafetyCoordinator #SingaporeConstruction #SafetyLessons #SafetyFirst #ConstructionSafety #ZeroHarm`,
     image: "/posts/7517698905627828225.jpg",
     date: "2026-10-19",
     reactions: 9,
     comments: 1,
-    url: "https://www.linkedin.com/feed/update/urn:li:activity:7517698905627828225/",
+    url: "https://www.linkedin.com/feed/update/urn:li:activity/7517698905627828225",
   },
-{
+  {
     id: "7517334844247552000",
     text: `⚠️ EVERY TIME A WORKER GETS HURT, THE FIRST QUESTION IS THE SAME: "WAS HE WEARING HIS PPE?" 😠
 But almost nobody asks the second question — the one that could have prevented it: "Why was the hazard still there at all?"
@@ -156,9 +167,9 @@ But almost nobody asks the second question — the one that could have prevented
     date: "2026-10-18",
     reactions: 1,
     comments: null,
-    url: "https://www.linkedin.com/feed/update/urn:li:activity:7517334844247552000/",
+    url: "https://www.linkedin.com/feed/update/urn:li:activity/7517334844247552000",
   },
-{
+  {
     id: "7517038232165879808",
     text: `🌫️ Singapore is choking right now — the 24-hour PSI crossed 200 in parts of the island this week, and many of us are coughing, with itchy eyes and tight chests. If you work outdoors, this one is for you. 🤧
 The haze is back, and PM2.5 particles are so tiny they go deep into your lungs and even into your blood. Here is what you SHOULD do and what you should NOT do:
@@ -180,37 +191,6 @@ How are you coping with the haze at your workplace? 🏗️
     date: "2026-10-17",
     reactions: 1,
     comments: null,
-    url: "https://www.linkedin.com/feed/update/urn:li:activity:7517038232165879808/",
+    url: "https://www.linkedin.com/feed/update/urn:li:activity/7517038232165879808",
   },
-{
-    id: "7516971335592382464",
-    text: `🔥 THE WRONG EXTINGUISHER CAN KILL YOU FASTER THAN THE FIRE.
-
-A worker sees flames on an electrical panel. He grabs the nearest red extinguisher and sprays water straight at it. The water conducts the current right back through the stream — the rescue becomes the second casualty. 💔
-
-Not every red canister fights every fire. Using the wrong one turns a small fire into a disaster. 🧯
-
-👷 Here is what we drill into every crew on site:
-
-1️⃣ 🔥 Know the 5 fire classes — A (wood, paper), B (flammable liquids), C (flammable gases), E (electrical), F (cooking oils). One wrong match and the "rescue" makes it worse.
-
-2️⃣ 💧 NEVER spray water on an electrical fire or burning oil — water conducts electricity, and on burning oil it makes the fire erupt and spread. That is how people die trying to help.
-
-3️⃣ ❄️ CO₂ is the king for electrical fires — no residue, safe on live equipment. But hold the horn by the handle only — the discharge can freeze-burn your hand, and in a small room it pushes oxygen out. Ventilate after.
-
-4️⃣ 🟡 ABC dry powder handles most fires — wood, liquids, gas, electrical. But the powder leaves corrosive residue that wrecks machines and electronics, so don't waste it where CO₂ would do.
-
-5️⃣ 🎯 Remember P.A.S.S. — Pull the pin, Aim LOW at the base of the flames, Squeeze the handle, Sweep side to side. Spray the flames instead of the base and you will empty the whole canister for nothing. A 9kg extinguisher gives you about 20–25 seconds — make them count.
-
-The rule: match the extinguisher to the fire — or don't fight it at all. If it is bigger than a wastebasket, get out and call 995. 💪
-
-❓ When did your team last run a hands-on extinguisher drill — not a briefing, a real pull-the-pin drill? Tell us below. 👇
-
-#WSH #SafetyCoordinator #SingaporeConstruction #FireSafety #FireExtinguisher #EmergencyPreparedness #SafetyFirst #ZeroHarm`,
-    image: "/posts/7516971335592382464.jpg",
-    date: "2026-10-17",
-    reactions: null,
-    comments: null,
-    url: "https://www.linkedin.com/feed/update/urn:li:activity:7516971335592382464",
-  }
 ];
